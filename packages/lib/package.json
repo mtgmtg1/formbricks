@@ -27,7 +27,7 @@
     "aws-crt": "1.21.3",
     "date-fns": "3.6.0",
     "jsonwebtoken": "9.0.2",
-    "markdown-it": "14.1.0",
+    "markdown-it": "14.3.3",
     "mime-types": "2.1.35",
     "nanoid": "5.0.7",
     "next-auth": "4.24.7",
